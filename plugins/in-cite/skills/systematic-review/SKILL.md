@@ -1,6 +1,6 @@
 ---
 name: systematic-review
-description: Runs a systematic review in In-Cite: question, search strings, screening, extraction, PRISMA counts and synthesis. Use for systematic, scoping or rapid reviews.
+description: "Runs a systematic review in In-Cite: question, search strings, screening, extraction, PRISMA counts and synthesis. Use for systematic, scoping or rapid reviews."
 ---
 
 # Systematic review
