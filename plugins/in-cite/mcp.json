@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "in-cite": {
+      "type": "streamable-http",
+      "url": "https://www.in-cite.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "authorizationUrl": "https://ezimuoggykixouyozxbl.supabase.co/auth/v1/oauth/authorize",
+            "tokenUrl": "https://ezimuoggykixouyozxbl.supabase.co/auth/v1/oauth/token",
+            "registrationUrl": "https://ezimuoggykixouyozxbl.supabase.co/auth/v1/oauth/clients/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
